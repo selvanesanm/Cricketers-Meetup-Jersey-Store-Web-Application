@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Event Registration | Cricketers MeetUp</title>
+        <link rel="stylesheet" href="form.css">
+    </head>
+    <body class="lov" bgcolor="black" style="color: white">
+        <header class="site-header">
+            <div class="nav-wrap">
+                <div class="logo">Cricketers MeetUp Registration</div>
+                <nav class="main-nav" aria-label="Main navigation">
+                    <a href="home.html">Home</a>
+                    <a href="form.html">Register</a>
+                    <a href="jersey.html">Jersey</a>
+                </nav>
+            </div>
+        </header>
+        <center>
+            <h1 class="form-page-title">CRICKETERS MEETUP</h1>
+            <hr>
+            <p style="max-width: 800px; margin: 0 auto; line-height: 1.6;">
+                Be part of a special cricket celebration.<br>
+                Meet the legend, feel the energy, and celebrate the spirit of the game.
+            </p>
+            <h2>Featured Cricketers</h2>
+            <ul class="cricketer-list">
+                <li>Virat Kohli</li>
+                <li>Mahendra Singh Dhoni</li>
+                <li>Rohit Sharma</li>
+                <li>Vaibhav Suryavanshi</li>
+                <li>Jasprit Bumrah</li>
+                <li>KL Rahul</li>
+                <li>Shubman Gill</li>
+                <li>Hardik Pandya</li>
+                <li>Ravindra Jadeja</li>
+                <li>Rishabh Pant</li>
+            </ul>
+        </center>
+
+        <main class="registration-page">
+            <section class="registration-card" aria-labelledby="registration-title">
+                <div class="registration-intro">
+                    <p class="eyebrow">SECURE EVENT REGISTRATION</p>
+                    <h1 id="registration-title">Cricketers Meetup Event</h1>
+                    <p>Complete the form below. We will use your details only for event updates and entry confirmation.</p>
+                    <p id="registration-count" class="registration-capacity" role="status" aria-live="polite">
+                        Loading registration count...
+                    </p>
+                    <div class="registration-note">
+                
+                        <strong>How to enter</strong>
+                        <span>Show your original AADHAAR card To Enter this event and buy jersey</span>
+                        <strong>What you get</strong>
+                        <span>Event access, a complimentary jersey, and a day with cricket fans.</span>
+                    </div>
+                </div>
+
+                <p id="login-required" class="form-message" role="status" hidden>
+                    <span id="login-required-message">Log in to your account before registering.</span>
+                    <a href="auth.html">Go to login</a>
+                </p>
+                <form class="registration-form" action="#" method="post" hidden>
+                    <div class="form-grid">
+                        <div class="field-group field-wide">
+                            <label for="full-name">Full name <span aria-hidden="true">*</span></label>
+                            <input id="full-name" name="full_name" type="text" placeholder="Enter your full name" autocomplete="name" minlength="3" maxlength="120" required>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="email">Email address <span aria-hidden="true">*</span></label>
+                            <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="phone">Phone number <span aria-hidden="true">*</span></label>
+                            <input id="phone" name="phone" type="tel" placeholder="10-digit mobile number" autocomplete="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" required>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="aadhaar">Aadhaar number <span aria-hidden="true">*</span></label>
+                            <input id="aadhaar" name="aadhaar" type="password" placeholder="12-digit Aadhaar number" inputmode="numeric" pattern="[0-9]{12}" maxlength="12" autocomplete="off" aria-describedby="aadhaar-note" required>
+                            <small id="aadhaar-note">Used only to prevent duplicate registrations. The full number is not stored.</small>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="age">Age <span aria-hidden="true">*</span></label>
+                            <input id="age" name="age" type="number" min="5" max="100" placeholder="Your age" required>
+                        </div>
+
+                        <fieldset class="field-group gender-group">
+                            <legend>Gender <span aria-hidden="true">*</span></legend>
+                            <label><input type="radio" name="gender" value="Male" required> Male</label>
+                            <label><input type="radio" name="gender" value="Female"> Female</label>
+                            <label><input type="radio" name="gender" value="Other"> Other</label>
+                        </fieldset>
+
+                        <div class="field-group">
+                            <label for="pass-type">Choose your pass <span aria-hidden="true">*</span></label>
+                            <select id="pass-type" name="pass_type" required>
+                                <option value="" selected disabled>Select a pass</option>
+                                <option value="Student Entry">Student Entry - INR 300</option>
+                                <option value="Normal Entry">Normal Entry - INR 500</option>
+                                <option value="VIP Pass">VIP Pass - INR 1500</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="city">City <span aria-hidden="true">*</span></label>
+                            <input id="city" name="city" type="text" placeholder="Your city" autocomplete="address-level2" minlength="2" maxlength="100" required>
+                        </div>
+                    </div>
+
+                    <label class="terms-check">
+                        <input name="terms_accepted" type="checkbox" value="yes" required>
+                        <span>I agree to receive event-related updates and confirm that these details are correct.</span>
+                    </label>
+
+                    <div class="form-actions">
+                        <button class="submit-button" type="submit" disabled>Complete registration</button>
+                        <button class="reset-button" type="reset">Clear form</button>
+                    </div>
+                    <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+                    <p class="required-note"><span aria-hidden="true">*</span> Required fields</p>
+                </form>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>© 2025 Cricketers Meet Up</p>
+            <nav aria-label="Footer navigation">
+                <a href="home.html">Home</a>
+                <a href="form.html">Register</a>
+                <a href="jersey.html">Jersey</a>
+            </nav>
+        </footer>
+        <script src="api.js" defer></script>
+        <script src="form.js" defer></script>
+    </body>
+</html>

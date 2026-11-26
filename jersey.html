@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Cricketers Meet Up - Jerseys</title>
+        <link rel="stylesheet" href="jersey.css">
+    </head>
+    <body class="full">
+        <header class="site-header">
+            <div class="nav-wrap">
+                <div class="logo">Cricketers MeetUp Event Registration</div>
+                <nav class="main-nav" aria-label="Main navigation">
+                    <a href="home.html">Home</a>
+                    <a href="form.html">Register</a>
+                    <a href="jersey.html">Jersey</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section class="jersey-intro">
+                <h1>Find your match-day jersey</h1>
+                <p>Choose a team, select your size, and place your free order.</p>
+            </section>
+
+            <div class="be">
+                <label for="jersey-search">Search jerseys</label>
+                <input id="jersey-search" type="search" placeholder="Search by team or jersey">
+                <p id="search-message" class="search-message" aria-live="polite"></p>
+            </div>
+
+            <section class="jersey-grid" aria-label="Available jerseys">
+                <article class="ss">
+                    <img src="img/rcb1.jpg" alt="RCB red jersey">
+                    <p class="yt">Bring the bold RCB spirit to every match.</p>
+                    <p class="jersey-price">One jersey: Free</p>
+                    <label class="size-choice">Size
+                        <select name="size">
+                            <option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
+                        </select>
+                    </label>
+                    <button class="buy-link" type="button" data-jersey-code="rcb-red">Buy Now</button>
+                </article>
+
+                <article class="ss">
+                    <img src="img/chennai.jpg" alt="CSK yellow jersey">
+                    <p class="yt">Celebrate the yellow army with a classic CSK jersey.</p>
+                    <p class="jersey-price">One jersey: Free</p>
+                    <label class="size-choice">Size
+                        <select name="size">
+                            <option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
+                        </select>
+                    </label>
+                    <button class="buy-link" type="button" data-jersey-code="csk-yellow">Buy Now</button>
+                </article>
+
+                <article class="ss">
+                    <img src="img/mumbai.jpg" alt="Mumbai blue jersey">
+                    <p class="yt">Support Mumbai with a smart blue jersey.</p>
+                    <p class="jersey-price">One jersey: Free</p>
+                    <label class="size-choice">Size
+                        <select name="size">
+                            <option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
+                        </select>
+                    </label>
+                    <button class="buy-link" type="button" data-jersey-code="mumbai-blue">Buy Now</button>
+                </article>
+
+                <article class="ss">
+                    <img src="img/all.jpg" alt="White cricket jersey">
+                    <p class="yt">A bright and comfortable cricket jersey.</p>
+                    <p class="jersey-price">One jersey: Free</p>
+                    <label class="size-choice">Size
+                        <select name="size">
+                            <option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
+                        </select>
+                    </label>
+                    <button class="buy-link" type="button" data-jersey-code="team-white">Buy Now</button>
+                </article>
+
+                <article class="ss">
+                    <img src="img/purple.jpg" alt="IPL purple jersey">
+                    <p class="yt">A lightweight jersey for match-day energy.</p>
+                    <p class="jersey-price">One jersey: Free</p>
+                    <label class="size-choice">Size
+                        <select name="size">
+                            <option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
+                        </select>
+                    </label>
+                    <button class="buy-link" type="button" data-jersey-code="ipl-purple">Buy Now</button>
+                </article>
+
+                <article class="ss">
+                    <img src="img/gt.jpg" alt="Gujarat blue jersey">
+                    <p class="yt">Show your support for Gujarat.</p>
+                    <p class="jersey-price">One jersey: Free</p>
+                    <label class="size-choice">Size
+                        <select name="size">
+                            <option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
+                        </select>
+                    </label>
+                    <button class="buy-link" type="button" data-jersey-code="gujarat-blue">Buy Now</button>
+                </article>
+
+                <article class="ss">
+                    <img src="img/pun.jpg" alt="Punjab red jersey">
+                    <p class="yt">Wear your Punjab pride.</p>
+                    <p class="jersey-price">One jersey: Free</p>
+                    <label class="size-choice">Size
+                        <select name="size">
+                            <option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
+                        </select>
+                    </label>
+                    <button class="buy-link" type="button" data-jersey-code="punjab-red">Buy Now</button>
+                </article>
+
+                <article class="ss">
+                    <img src="img/lsg.jpg" alt="LSG blue jersey">
+                    <p class="yt">A modern LSG jersey for everyday wear.</p>
+                    <p class="jersey-price">One jersey: Free</p>
+                    <label class="size-choice">Size
+                        <select name="size">
+                            <option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
+                        </select>
+                    </label>
+                    <button class="buy-link" type="button" data-jersey-code="lsg-blue">Buy Now</button>
+                </article>
+
+                <article class="ss">
+                    <img src="img/srh.jpg" alt="Hyderabad orange jersey">
+                    <p class="yt">Bring the orange energy of Hyderabad.</p>
+                    <p class="jersey-price">One jersey: Free</p>
+                    <label class="size-choice">Size
+                        <select name="size">
+                            <option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
+                        </select>
+                    </label>
+                    <button class="buy-link" type="button" data-jersey-code="hyderabad-orange">Buy Now</button>
+                </article>
+
+                <article class="ss">
+                    <img src="img/delhi.jpg" alt="Delhi blue jersey">
+                    <p class="yt">Show your Delhi support.</p>
+                    <p class="jersey-price">One jersey: Free</p>
+                    <label class="size-choice">Size
+                        <select name="size">
+                            <option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
+                        </select>
+                    </label>
+                    <button class="buy-link" type="button" data-jersey-code="delhi-blue">Buy Now</button>
+                </article>
+
+                <article class="ss">
+                    <img src="img/rr.jpg" alt="Rajasthan pink jersey">
+                    <p class="yt">Celebrate Rajasthan cricket.</p>
+                    <p class="jersey-price">One jersey: Free</p>
+                    <label class="size-choice">Size
+                        <select name="size">
+                            <option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
+                        </select>
+                    </label>
+                    <button class="buy-link" type="button" data-jersey-code="rajasthan-pink">Buy Now</button>
+                </article>
+
+                <article class="ss">
+                    <img src="img/rcb.jpg" alt="Black RCB jersey">
+                    <p class="yt">Make a match-day statement with RCB.</p>
+                    <p class="jersey-price">One jersey: Free</p>
+                    <label class="size-choice">Size
+                        <select name="size">
+                            <option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
+                        </select>
+                    </label>
+                    <button class="buy-link" type="button" data-jersey-code="rcb-black">Buy Now</button>
+                </article>
+
+                <article class="ss">
+                    <img src="img/60.jpg" alt="Blue cricket jersey">
+                    <p class="yt">Support your favorite team.</p>
+                    <p class="jersey-price">One jersey: Free</p>
+                    <label class="size-choice">Size
+                        <select name="size">
+                            <option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
+                        </select>
+                    </label>
+                    <button class="buy-link" type="button" data-jersey-code="cricket-blue">Buy Now</button>
+                </article>
+
+                <article class="ss">
+                    <img src="img/lastt.jpg" alt="All teams cricket jersey">
+                    <p class="yt">Celebrate the complete IPL experience.</p>
+                    <p class="jersey-price">One jersey: Free</p>
+                    <label class="size-choice">Size
+                        <select name="size">
+                            <option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
+                        </select>
+                    </label>
+                    <button class="buy-link" type="button" data-jersey-code="all-teams">Buy Now</button>
+                </article>
+            </section>
+        </main>
+
+        <dialog id="order-dialog" class="order-dialog" aria-labelledby="order-title">
+            <form id="order-form" class="order-form">
+                <h2 id="order-title">Order a jersey</h2>
+                <p>Only event registrants can order. Enter the same Aadhaar number used for event registration.</p>
+                <label for="order-name">Full name</label>
+                <input id="order-name" name="full_name" type="text" minlength="3" maxlength="120" autocomplete="name" required>
+                <label for="order-phone">Mobile number</label>
+                <input id="order-phone" name="phone" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" autocomplete="tel" placeholder="10-digit mobile number" required>
+                <label for="order-aadhaar">Aadhaar number</label>
+                <input id="order-aadhaar" name="aadhaar" type="password" inputmode="numeric" pattern="[0-9]{12}" maxlength="12" autocomplete="off" placeholder="12-digit Aadhaar number" required>
+                <input id="order-jersey-code" name="jersey_code" type="hidden">
+                <input id="order-size" name="size" type="hidden">
+                <p id="order-message" class="order-message" role="status" aria-live="polite"></p>
+                <div class="order-actions">
+                    <button class="buy-link" type="submit">Place order</button>
+                    <button id="close-order" class="close-order" type="button">Cancel</button>
+                </div>
+            </form>
+        </dialog>
+
+        <footer class="site-footer">
+            <p>© 2025 Cricketers Meet Up</p>
+            <nav aria-label="Footer navigation">
+                <a href="home.html">Home</a>
+                <a href="form.html">Register</a>
+                <a href="jersey.html">Jersey</a>
+            </nav>
+        </footer>
+        <script src="api.js"></script>
+        <script src="jersey.js"></script>
+    </body>
+</html>
