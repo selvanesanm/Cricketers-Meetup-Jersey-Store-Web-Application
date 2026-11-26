@@ -58,4 +58,4 @@ Users create an account and log in to register for the cricket meet-up. They can
 
 ---
 
-**Developed using React, Python, FastAPI, and MySQL.**
+**Developed using React, Python, FastAPI, REST APIs, and MySQL.**
